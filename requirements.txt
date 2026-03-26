@@ -6,3 +6,7 @@ matplotlib
 seaborn
 streamlit
 emoji
+joblib
+scipy
+google-generativeai
+openai
